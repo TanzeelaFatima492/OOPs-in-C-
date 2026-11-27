@@ -1,0 +1,87 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+	system("cls");
+	cout << "FATIMA" << endl;
+	system("color A");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color B");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color C");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color D");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color E");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color F");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color G");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color H");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color I");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color J");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color K");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color L");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color M");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color N");
+	system("cls");
+	cout << "FATIMA" << endl;
+	system("color O");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color P");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color Q");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color R");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color S");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color T");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color U");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color V");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color W");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color X");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color Y");
+		system("cls");
+	cout << "FATIMA" << endl;
+	system("color Z");
+	return 0;
+}
+
+//coded by Tanzeela fatima
+
